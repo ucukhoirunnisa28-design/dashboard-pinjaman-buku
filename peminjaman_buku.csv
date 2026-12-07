@@ -1,0 +1,31 @@
+ID_Peminjaman,Tanggal_Pinjam,Tanggal_Kembali,Nama_Peminjam,Judul_Buku,Kategori,Status
+P001,2026-11-01,2026-11-08,Ahmad,Laskar Pelangi,Fiksi,Kembali
+P002,2026-11-01,,Siti,Dasar Python,Teknologi,Dipinjam
+P003,2026-11-02,2026-11-09,Rizky,Matematika Dasar,Pelajaran,Kembali
+P004,2026-11-03,,Putri,Bumi Manusia,Fiksi,Dipinjam
+P005,2026-11-03,2026-11-10,Andi,HTML dan CSS,Teknologi,Kembali
+P006,2026-11-04,,Dewi,Akuntansi Dasar,Pelajaran,Dipinjam
+P007,2026-11-05,2026-11-12,Fajar,Negeri 5 Menara,Fiksi,Kembali
+P008,2026-11-05,,Nadia,Database Dasar,Teknologi,Dipinjam
+P009,2026-11-06,2026-11-13,Ilham,Ekonomi Dasar,Pelajaran,Kembali
+P010,2026-11-07,,Rani,Laut Bercerita,Fiksi,Dipinjam
+P011,2026-11-08,2026-11-15,Ahmad,Algoritma Python,Teknologi,Kembali
+P012,2026-11-08,,Siti,Sejarah Indonesia,Pelajaran,Dipinjam
+P013,2026-11-09,2026-11-16,Rizky,Dilan,Fiksi,Kembali
+P014,2026-11-10,,Putri,JavaScript,Teknologi,Dipinjam
+P015,2026-11-10,2026-11-17,Andi,Statistika Dasar,Pelajaran,Kembali
+P016,2026-11-11,,Dewi,Perahu Kertas,Fiksi,Dipinjam
+P017,2026-11-12,2026-11-19,Fajar,Web Programming,Teknologi,Kembali
+P018,2026-11-12,,Nadia,Geografi,Pelajaran,Dipinjam
+P019,2026-11-13,2026-11-20,Ilham,Pulang,Fiksi,Kembali
+P020,2026-11-14,,Rani,Sistem Informasi,Teknologi,Dipinjam
+P021,2026-11-15,2026-11-22,Ahmad,Kimia Dasar,Pelajaran,Kembali
+P022,2026-11-16,,Siti,Ayat-Ayat Cinta,Fiksi,Dipinjam
+P023,2026-11-17,2026-11-24,Rizky,Python Pemula,Teknologi,Kembali
+P024,2026-11-18,,Putri,Bahasa Indonesia,Pelajaran,Dipinjam
+P025,2026-11-19,2026-11-26,Andi,Ranah 3 Warna,Fiksi,Kembali
+P026,2026-11-20,,Dewi,Manajemen Keuangan,Pelajaran,Dipinjam
+P027,2026-11-21,2026-11-28,Fajar,Ilmu Komputer,Teknologi,Kembali
+P028,2026-11-22,,Nadia,Bumi,Fiksi,Dipinjam
+P029,2026-11-23,2026-11-30,Ilham,Ekonomi Mikro,Pelajaran,Kembali
+P030,2026-11-24,,Rani,Dasar Jaringan,Teknologi,Dipinjam
